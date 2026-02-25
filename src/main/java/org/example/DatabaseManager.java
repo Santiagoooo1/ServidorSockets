@@ -8,9 +8,9 @@ public class DatabaseManager {
     static {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            System.out.println("✅ Driver MySQL cargado");
+            System.out.println("Driver MySQL cargado");
         } catch (ClassNotFoundException e) {
-            System.out.println("❌ Driver MySQL NO está en el classpath");
+            System.out.println("Driver MySQL NO está en el classpath");
             throw new RuntimeException(e);
         }
     }
